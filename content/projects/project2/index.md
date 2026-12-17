@@ -39,7 +39,7 @@ editPost:
 
 <div class="method-item"><span>03</span><div><h3>Truncated U-Net (t-UNet)</h3><p>Replaces iterative optimization with a waveform neural network that learns relationships among microphone recordings and predicts interference-reduced outputs.</p><small>Strength: substantially faster inference and better SDR than the earlier CAE/KAMIR baselines in the simulated setting.</small><a href="../../papers/paper1/">Associated paper →</a></div></div>
 
-<div class="method-item"><span>04</span><div><h3>GIRNet</h3><p>Extends the waveform approach to reverberant and nonlinear conditions using graph attention. Microphone/source tracks are modeled as graph nodes and their dependencies guide the separator.</p><small>Strength: stronger cross-source relational modeling and promising out-of-domain behavior on live recordings.</small><a href="../../papers/girnet/">Associated paper →</a></div></div>
+<div class="method-item"><span>04</span><div><h3>GIRNet</h3><p>A waveform separator that removes bleed from every channel while estimating a directed source-to-microphone bleed graph, and uses the same edges to weight the exchange of information between channels.</p><small>Strength: an interpretable bleed graph that the separator demonstrably uses, at separation quality on par with an equal-size attention model.</small><a href="../../papers/girnet/">Associated paper →</a></div></div>
 
 <div class="method-item"><span>05</span><div><h3>cGANIR</h3><p>A conditional generative model that takes a single contaminated track and generates a bleed-reduced version, avoiding the need for multichannel inference at test time.</p><small>Published at ICASSP 2026.</small><a href="../../papers/cganir/">Associated paper →</a></div></div>
 
@@ -56,7 +56,7 @@ editPost:
 <div class="work-grid">
   <a class="work-card" href="../../papers/paper2/"><strong>MS Thesis</strong><small>Interference Reduction in Microphone Recordings for Music Source Separation</small><span>Thesis →</span></a>
   <a class="work-card" href="../../papers/paper1/"><strong>WASPAA 2023</strong><small>Neural Networks for Interference Reduction in Multi-Track Recordings</small><span>Paper →</span></a>
-  <a class="work-card" href="../../papers/girnet/"><strong>GIRNet</strong><small>Graph-Based Interference Reduction for Multitrack Music Recordings</small><span>Paper →</span></a>
+  <a class="work-card" href="../../papers/girnet/"><strong>GIRNet</strong><small>Directed-Graph Learning for Interpretable Microphone Bleed Reduction</small><span>Paper →</span></a>
   <a class="work-card" href="../../papers/cganir/"><strong>ICASSP 2026</strong><small>Bleed No More: Generative Interference Reduction for Musical Recordings</small><span>Paper →</span></a>
 </div>
 
