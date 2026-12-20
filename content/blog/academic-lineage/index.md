@@ -5,7 +5,7 @@ description: "Tracing my academic lineage through signal processing and acoustic
 tags: ["academic genealogy", "signal processing", "research", "history"]
 ---
 
-A few weeks ago, my PhD advisor, [Ryan Corey](https://www.ryan-corey.com/), mentioned that Amar Bose was part of his academic lineage. Curious, I began tracing the academic ancestry of both my PhD advisor at UIC and my master's advisor, Padmanabhan Rajan, at IIT Mandi.
+A few weeks ago, my PhD advisor, [Ryan Corey](https://ece.uic.edu/profiles/corey-ryan/), mentioned that Amar Bose was part of his academic lineage. Curious, I began tracing the academic ancestry of both my PhD advisor at UIC and my master's advisor, [Padmanabhan Rajan](https://scholar.google.com/citations?hl=en&user=g2W04wkAAAAJ&view_op=list_works&sortby=pubdate), at IIT Mandi.
 
 Both paths connect to the history of signal processing and acoustics.
 
@@ -19,7 +19,7 @@ Both paths connect to the history of signal processing and acoustics.
         <li><a class="g-person" href="https://bosefellows.mit.edu/drbose/" target="_blank" rel="noopener noreferrer"><span class="g-name">Amar G. Bose</span><span class="g-role">Acoustics · nonlinear systems</span></a></li>
         <li><a class="g-person" href="https://ethw.org/Oral-History:Alan_Oppenheim" target="_blank" rel="noopener noreferrer"><span class="g-name">Alan V. Oppenheim</span><span class="g-role">Digital signal processing</span></a></li>
         <li><a class="g-person" href="https://ece.illinois.edu/about/directory/faculty/acsinger" target="_blank" rel="noopener noreferrer"><span class="g-name">Andrew C. Singer</span><span class="g-role">Signal processing · communications</span></a></li>
-        <li><a class="g-person" href="https://www.ryan-corey.com/" target="_blank" rel="noopener noreferrer"><span class="g-name">Ryan M. Corey</span><span class="g-role">My PhD advisor · microphone arrays</span></a></li>
+        <li><a class="g-person" href="https://ece.uic.edu/profiles/corey-ryan/" target="_blank" rel="noopener noreferrer"><span class="g-name">Ryan M. Corey</span><span class="g-role">My PhD advisor · microphone arrays</span></a></li>
       </ol>
     </section>
     <section class="g-branch g-ms" aria-label="MS mentorship lineage">
@@ -28,11 +28,11 @@ Both paths connect to the history of signal processing and acoustics.
         <li><a class="g-person" href="https://repository.iit.edu/" target="_blank" rel="noopener noreferrer"><span class="g-name">B. S. Ramakrishna</span><span class="g-role">Acoustics · Illinois Tech PhD, 1949</span></a></li>
         <li><a class="g-person" href="https://signalprocessingsociety.org/index.php/newsletter/2021/02/interview-prof-b-yegnanarayana-insa-senior-scientist-iiit-hyderabad-india" target="_blank" rel="noopener noreferrer"><span class="g-name">Bayya Yegnanarayana</span><span class="g-role">Room acoustics · speech processing</span></a></li>
         <li><a class="g-person" href="https://signalprocessingsociety.org/our-story/news-updates/2020/09/series-highlight-women-signal-processing-dr-hema-murthy" target="_blank" rel="noopener noreferrer"><span class="g-name">Hema A. Murthy</span><span class="g-role">Speech · music · phase analysis</span></a></li>
-        <li><div class="g-person"><span class="g-name">Padmanabhan Rajan</span><span class="g-role">My MS advisor · audio analysis</span></div></li>
+        <li><a class="g-person" href="https://scholar.google.com/citations?hl=en&amp;user=g2W04wkAAAAJ&amp;view_op=list_works&amp;sortby=pubdate" target="_blank" rel="noopener noreferrer"><span class="g-name">Padmanabhan Rajan</span><span class="g-role">My MS advisor · audio analysis</span></a></li>
       </ol>
     </section>
   </div>
-  <div class="g-converge"><div class="g-converge-mark" aria-hidden="true"></div><div class="g-converge-card"><strong>Rajesh Rameshbabu</strong><span>PhD, University of Illinois Chicago · MS by Research, IIT Mandi<br>Multichannel audio · source separation · interference reduction</span></div></div>
+  <div class="g-converge"><div class="g-converge-mark" aria-hidden="true"></div><div class="g-converge-card"><strong>Rajesh Rameshbabu</strong><span>PhD, University of Illinois Chicago · MS by Research, IIT Mandi</span></div></div>
   <p class="g-note">The tree follows doctoral supervision, except my link to Padmanabhan Rajan, which represents master's research supervision. Linked pages provide background.</p>
 </div>
 
